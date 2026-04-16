@@ -1,0 +1,14 @@
+<div class="container">
+  <igx-input-group type="border" [class.disabled-look]="isDisabled">
+    <input
+      igxInput
+      name="fullName"
+      type="text"
+      [readonly]="isDisabled"
+      [(ngModel)]="value"
+    />
+  </igx-input-group>
+  <button igxButton="contained" (click)="isDisabled = !isDisabled">
+    {{ isDisabled ? 'Enable' : 'Disable' }}
+  </button>
+</div> 

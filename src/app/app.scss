@@ -1,0 +1,32 @@
+.container {
+  max-width: 550px;
+  margin: 10px;
+}
+
+::ng-deep .disabled-look {
+  input {
+    color: rgba(0, 0, 0, 0.38) !important;
+  }
+
+  &.igx-input-group--focused {
+    .igx-input-group__bundle-start {
+      border-inline-start-width: 1px !important;
+      border-block-width: 1px !important;
+      border-inline-start-color: rgba(0, 0, 0, 0.38) !important;
+      border-block-color: rgba(0, 0, 0, 0.38) !important;
+    }
+
+    .igx-input-group__bundle-end {
+      border-inline-end-width: 1px !important;
+      border-block-width: 1px !important;
+      border-inline-end-color: rgba(0, 0, 0, 0.38) !important;
+      border-block-color: rgba(0, 0, 0, 0.38) !important;
+    }
+
+    .igx-input-group__notch,
+    .igx-input-group__filler {
+      border-block-width: 1px !important;
+      border-block-color: rgba(0, 0, 0, 0.38) !important;
+    }
+  }
+}
